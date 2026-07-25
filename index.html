@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alive Podcast — Where Leaders Inspire Ethiopian Enterprise</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== TOAST NOTIFICATION ===================== -->
+    <div class="toast" id="toast"></div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    
+
+<nav class="navbar" id="navbar">
+    <div class="nav-inner">
+        <a href="#hero" class="nav-logo" aria-label="Alive Podcast Home">
+            <svg class="logo-svg" viewBox="0 0 140 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Icon: black square + red border + white mic+A -->
+                <rect x="0" y="0" width="36" height="36" rx="8" fill="#0a0a0a"/>
+                <rect x="0" y="0" width="36" height="36" rx="8" stroke="#FF1A1A" stroke-width="1.8"/>
+                <!-- Microphone grille (top circle) -->
+                <rect x="13" y="6" width="10" height="13" rx="5" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+                <!-- Mic grille lines -->
+                <line x1="13" y1="10" x2="23" y2="10" stroke="#FFFFFF" stroke-width="0.8" opacity="0.4"/>
+                <line x1="13" y1="13" x2="23" y2="13" stroke="#FFFFFF" stroke-width="0.8" opacity="0.4"/>
+                <line x1="13" y1="16" x2="23" y2="16" stroke="#FFFFFF" stroke-width="0.8" opacity="0.4"/>
+                <!-- Mic stem -->
+                <line x1="18" y1="19" x2="18" y2="25" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+                <!-- Mic base arc -->
+                <path d="M13 25C13 27.2 15.2 29 18 29C20.8 29 23 27.2 23 25" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+                <!-- Letter A overlaid at center -->
+                <text x="18" y="17" font-family="Poppins, sans-serif" font-size="8.5" font-weight="800" fill="#FFFFFF" text-anchor="middle" opacity="0.9">A</text>
+                <!-- Text: ALIVE -->
+                <text x="44" y="25" font-family="Poppins, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">ALIVE</text>
+                <!-- FM badge -->
+                <text x="110" y="25" font-family="Poppins, sans-serif" font-size="8" font-weight="500" fill="#FF1A1A" letter-spacing="1.5">FM</text>
+            </svg>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#episodes">Episodes</a></li>
+            <li><a href="#sub-channels">Sub-Channels</a></li>
+            <li><a href="#sponsors">Sponsors</a></li>
+            <li><a href="#invite-guest">Invite Guest</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <a href="#sponsors" class="nav-cta">Partner With Us</a>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="hero">
+        <!-- Studio background image -->
+        <div class="hero-bg-image">
+            <img src="assets/bg-image.jpg" alt="" aria-hidden="true">
+        </div>
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-noise"></div>
+            <div class="hero-grid-lines"></div>
+            <!-- Vignette for depth -->
+            <div class="hero-vignette"></div>
+        </div>
+
+        <div class="hero-content fade-up">
+            <h1 class="hero-headline">
+                Where Leaders<br>
+                <span class="hero-inspire">Inspire</span><br>
+                <span class="hero-enterprise">Ethiopian Enterprise</span>
+            </h1>
+
+            <p class="hero-host">Hosted by <strong>Abhram Fantu</strong></p>
+
+            <p class="hero-description">
+                A media node documenting the innovation and growth of East Africa's
+                most ambitious commercial pioneers — through long-form conversations,
+                strategic breakdowns, and unfiltered insight.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#sponsors" class="btn btn-primary">Secure Core Sponsorship</a>
+                <a href="#episodes" class="btn btn-secondary">Explore Guest Library</a>
+            </div>
+        </div>
+
+        <!-- Statistics Cards -->
+        <div class="stats-section fade-up">
+            <p class="stats-label">Trusted by Top-Tier Regional Operators</p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number" data-target="270">0K+</span>
+                    <span class="stat-desc">YouTube Subscribers</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="400">0+</span>
+                    <span class="stat-desc">Episodes Produced</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="10">0M+</span>
+                    <span class="stat-desc">Aggregate Views</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="450">0K+</span>
+                    <span class="stat-desc">Monthly Channel Reach</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== BROADCASTING COMMERCIAL INTEL ===================== -->
+    <section class="episodes-section" id="episodes">
+        <div class="section-inner fade-up">
+            <div class="section-header">
+                <span class="section-badge">Latest Releases</span>
+                <h2 class="section-title">Broadcasting Commercial Intel</h2>
+                <p class="section-subtitle">
+                    Explore guest insights, business model breakdowns, audio briefings, and key policy takeaways.
+                </p>
+            </div>
+
+            <div class="episodes-grid">
+                <!-- Episode Card 1 -->
+                <article class="episode-card">
+                    <div class="episode-thumbnail">
+                        <img src="assets/episode1.jpg" alt="Body Builder Episode" loading="lazy">
+                        <div class="episode-play-overlay">
+                            <div class="play-btn-circle">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5v14l11-7L8 5z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <span class="episode-date">Published May 21, 2026</span>
+                        <h3 class="episode-title">Body Building ህይወትህን እንድታጣ ሊያደርግህ ይችላል! <br> ዳግማዊ አሸናፊ | ዳግማዊ አሸናፊ</h3>
+                        <p class="episode-desc">
+                            Body Building Can Make You Lose Your Life! <br> Second Winner | Dagmawi Ashenafi
+                        </p>
+                        <div class="episode-divider"></div>
+                        <div class="episode-actions">
+                            <a href="https://youtu.be/jIWorRAkAiY?si=HqzZ-JsfdnmDMbX6" target="_blank" rel="noopener noreferrer" class="btn-episode btn-watch">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" fill="currentColor"/>
+                                </svg>
+                                Watch on YouTube
+                            </a>
+                            <button class="btn-episode btn-share" data-share-url="https://youtu.be/jIWorRAkAiY?si=HqzZ-JsfdnmDMbX6" data-share-title="Body Building ህይወትህን እንድታጣ ሊያደርግህ ይችላል!">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7a3.27 3.27 0 0 0 0-1.4l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.03.47.08.7L8.04 9.81a2.99 2.99 0 0 0-4.08 0 2.99 2.99 0 0 0 0 4.24 2.99 2.99 0 0 0 4.08 0l6.92 4.02c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3s3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                Share
+                            </button>
+                            <span class="episode-views">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                124K views
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Episode Card 2 -->
+                <article class="episode-card">
+                    <div class="episode-thumbnail">
+                        <img src="assets/episode2.jpg" alt="Yango CEO Episode" loading="lazy">
+                        <div class="episode-play-overlay">
+                            <div class="play-btn-circle">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5v14l11-7L8 5z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <span class="episode-date">Published Nov 28, 2026</span>
+                        <h3 class="episode-title">የህይወት ዋና አላማ መኖር ነው! የያንጎ ኢትዮጵያ CEO</h3>
+                        <p class="episode-desc">
+                            The main purpose of life is to live! Yango Ethiopia CEO
+                        </p>
+                        <div class="episode-divider"></div>
+                        <div class="episode-actions">
+                            <a href="https://youtu.be/uewL8A-2rTs?si=VgCDMdNkUIJUeUj2" target="_blank" rel="noopener noreferrer" class="btn-episode btn-watch">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" fill="currentColor"/>
+                                </svg>
+                                Watch on YouTube
+                            </a>
+                            <button class="btn-episode btn-share" data-share-url="https://youtu.be/uewL8A-2rTs?si=VgCDMdNkUIJUeUj2" data-share-title="የህይወት ዋና አላማ መኖር ነው! የያንጎ ኢትዮጵያ CEO">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7a3.27 3.27 0 0 0 0-1.4l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.03.47.08.7L8.04 9.81a2.99 2.99 0 0 0-4.08 0 2.99 2.99 0 0 0 0 4.24 2.99 2.99 0 0 0 4.08 0l6.92 4.02c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3s3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                Share
+                            </button>
+                            <span class="episode-views">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                98K views
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Episode Card 3 -->
+                <article class="episode-card">
+                    <div class="episode-thumbnail">
+                        <img src="assets/episode3.jpg" alt="Wealth Business Episode" loading="lazy">
+                        <div class="episode-play-overlay">
+                            <div class="play-btn-circle">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5v14l11-7L8 5z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <span class="episode-date">Published April 10, 2026</span>
+                        <h3 class="episode-title">የተደበቀብን የስኬታማ ሰዎች ሚስጥር</h3>
+                        <p class="episode-desc">
+                            The Ultimate Masterclass on Wealth, Business & Success
+                        </p>
+                        <div class="episode-divider"></div>
+                        <div class="episode-actions">
+                            <a href="https://youtu.be/3s7feg81DCY?si=Ri_54BAezOftqM4w" target="_blank" rel="noopener noreferrer" class="btn-episode btn-watch">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" fill="currentColor"/>
+                                </svg>
+                                Watch on YouTube
+                            </a>
+                            <button class="btn-episode btn-share" data-share-url="https://youtu.be/3s7feg81DCY?si=Ri_54BAezOftqM4w" data-share-title="የተደበቀብን የስኬታማ ሰዎች ሚስጥር">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7a3.27 3.27 0 0 0 0-1.4l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.03.47.08.7L8.04 9.81a2.99 2.99 0 0 0-4.08 0 2.99 2.99 0 0 0 0 4.24 2.99 2.99 0 0 0 4.08 0l6.92 4.02c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3s3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                Share
+                            </button>
+                            <span class="episode-views">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                156K views
+                            </span>
+                        </div>
+                    </div>
+                </article>
+                                <!-- Episode Card 4 -->
+                <article class="episode-card">
+                    <div class="episode-thumbnail">
+                        <img src="assets/episode4.jpg" alt="Community Leaders Episode" loading="lazy">
+                        <div class="episode-play-overlay">
+                            <div class="play-btn-circle">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5v14l11-7L8 5z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <span class="episode-date">Published March 05, 2026</span>
+                        <h3 class="episode-title">የማህበረሰብ አመራሮ ኃይል: ታላላቅ አቅራቢያዎች እና ማህበረሰባዊ ትራስቶቻቸው</h3>
+                        <p class="episode-desc">
+                            The Power of Community Leadership: Top Presenters and Their Social Responsibilities
+                        </p>
+                        <div class="episode-divider"></div>
+                        <div class="episode-actions">
+                            <a href="https://youtu.be/NvZSNEDHovM?si=AGli3EDqgnKqf_HO" target="_blank" rel="noopener noreferrer" class="btn-episode btn-watch">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" fill="currentColor"/>
+                                </svg>
+                                Watch on YouTube
+                            </a>
+                            <button class="btn-episode btn-share" data-share-url="https://youtu.be/NvZSNEDHovM?si=AGli3EDqgnKqf_HO" data-share-title="የማህበረሰብ አመራሮ ኃይል">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7a3.27 3.27 0 0 0 0-1.4l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.03.47.08.7L8.04 9.81a2.99 2.99 0 0 0-4.08 0 2.99 2.99 0 0 0 0 4.24 2.99 2.99 0 0 0 4.08 0l6.92 4.02c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3s3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                Share
+                            </button>
+                            <span class="episode-views">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                87K views
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Episode Card 5 -->
+                <article class="episode-card">
+                    <div class="episode-thumbnail">
+                        <img src="assets/episode5.jpg" alt="AI and Robotics Episode" loading="lazy">
+                        <div class="episode-play-overlay">
+                            <div class="play-btn-circle">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5v14l11-7L8 5z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <span class="episode-date">Published February 14, 2026</span>
+                        <h3 class="episode-title">ሰውና ማሽን እጅ ይጋፋል: AI የኢትዮጵያን የስራ አሰገጥሟል እንዴት?</h3>
+                        <p class="episode-desc">
+                            Human Meets Machine: How AI Is Reshaping Ethiopia's Workforce and Industrial Landscape
+                        </p>
+                        <div class="episode-divider"></div>
+                        <div class="episode-actions">
+                            <a href="https://youtu.be/sLsSlj6DRqw?si=yjtf8n0go35oNgnL" target="_blank" rel="noopener noreferrer" class="btn-episode btn-watch">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" fill="currentColor"/>
+                                </svg>
+                                Watch on YouTube
+                            </a>
+                            <button class="btn-episode btn-share" data-share-url="https://youtu.be/sLsSlj6DRqw?si=yjtf8n0go35oNgnL" data-share-title="ሰውና ማሽን እጅ ይጋፋል: AI">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7a3.27 3.27 0 0 0 0-1.4l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.03.47.08.7L8.04 9.81a2.99 2.99 0 0 0-4.08 0 2.99 2.99 0 0 0 0 4.24 2.99 2.99 0 0 0 4.08 0l6.92 4.02c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3s3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                Share
+                            </button>
+                            <span class="episode-views">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                203K views
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Episode Card 6 -->
+                <article class="episode-card">
+                    <div class="episode-thumbnail">
+                        <img src="assets/episode6.jpg" alt="Urban Development Episode" loading="lazy">
+                        <div class="episode-play-overlay">
+                            <div class="play-btn-circle">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5v14l11-7L8 5z" fill="white"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <span class="episode-date">Published January 22, 2026</span>
+                        <h3 class="episode-title">የአዲስ አበባ ሌላ እየተገነባ ነው: የከተማ ልማት የወጣቶችን እያሳደገ</h3>
+                        <p class="episode-desc">
+                            Addis Ababa's New Frontier: How Urban Development Is Transforming Youth Opportunities
+                        </p>
+                        <div class="episode-divider"></div>
+                        <div class="episode-actions">
+                            <a href="https://youtu.be/OQB2RpLCAkU?si=8XVFfDW16zl8ObHw" target="_blank" rel="noopener noreferrer" class="btn-episode btn-watch">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" fill="currentColor"/>
+                                </svg>
+                                Watch on YouTube
+                            </a>
+                            <button class="btn-episode btn-share" data-share-url="https://youtu.be/OQB2RpLCAkU?si=8XVFfDW16zl8ObHw" data-share-title="የአዲስ አበባ ሌላ እየተገነባ ነው">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7a3.27 3.27 0 0 0 0-1.4l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.03.47.08.7L8.04 9.81a2.99 2.99 0 0 0-4.08 0 2.99 2.99 0 0 0 0 4.24 2.99 2.99 0 0 0 4.08 0l6.92 4.02c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3s3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                Share
+                            </button>
+                            <span class="episode-views">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="currentColor"/>
+                                </svg>
+                                145K views
+                            </span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ALIVE MEDIA NETWORK ===================== -->
+    <section class="network-section" id="sub-channels">
+        <div class="section-inner fade-up">
+            <div class="section-header">
+                <span class="section-badge">Ecosystem</span>
+                <h2 class="section-title">
+                    The Alive Media <span class="text-red">Network</span>
+                </h2>
+                <p class="section-subtitle">
+                    Spanning micro-education, macro economic policy, cultural commentary, and
+                    entrepreneurial strategy — our sub-channels guarantee comprehensive coverage
+                    of the East African enterprise landscape.
+                </p>
+            </div>
+
+            <div class="network-grid">
+                <!-- Channel Card 1: ABRHAM FANTU Journey -->
+                <article class="channel-card">
+                    <div class="channel-header">
+                        <div class="channel-profile-img">
+                            <img src="assets/profile1.png" alt="ABRHAM FANTU Journey" loading="lazy">
+                        </div>
+                        <div class="channel-header-text">
+                            <h3 class="channel-name">Abraham Fantu <span class="channel-tag">Journey</span></h3>
+                            <p class="channel-handle">@journeyofabrh</p>
+                        </div>
+                    </div>
+                    <div class="channel-banner">
+                        <img src="assets/banner2.jpg" alt="ABRHAM FANTU Journey Banner" loading="lazy">
+                        <div class="channel-banner-overlay"></div>
+                    </div>
+                    <div class="channel-info">
+                        <p class="channel-desc">
+                            Focusing on personal development, mental resilience, 
+                            and behind the scenes struggles of top Ethiopian creators and builders.
+                        </p>
+                        <a href="http://www.youtube.com/@journyofabrsh" target="_blank" rel="noopener noreferrer" class="btn-channel">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" fill="currentColor"/>
+                            </svg>
+                            Explore Channel
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Channel Card 2: ALIVE MAIN POINT -->
+                <article class="channel-card channel-card-accent">
+                    <div class="channel-header">
+                        <div class="channel-profile-img channel-profile-img-accent">
+                            <img src="assets/profile2.png" alt="ALIVE MAIN POINT" loading="lazy">
+                        </div>
+                        <div class="channel-header-text">
+                            <h3 class="channel-name">Alive Podcast <span class="channel-tag">Main Point</span></h3>
+                            <p class="channel-handle">@ALIVESHORTS</p>
+                        </div>
+                    </div>
+                    <div class="channel-banner channel-banner-accent">
+                        <img src="assets/banner1.jpg" alt="ALIVE MAIN POINT Banner" loading="lazy">
+                        <div class="channel-banner-overlay channel-banner-overlay-accent"></div>
+                    </div>
+                    <div class="channel-info">
+                        <p class="channel-desc">
+                           Curated 10 to 20 minute power highlights extracting high impact lessons on leadership, 
+                           wealth generation, and African innovation from our primary interviews.
+                        </p>
+                        <a href="http://www.youtube.com/@ALIVESHORTS" target="_blank" rel="noopener noreferrer" class="btn-channel btn-channel-accent">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" fill="currentColor"/>
+                            </svg>
+                            Explore Channel
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SPONSORS SECTION ===================== -->
+    <section class="sponsors-section" id="sponsors">
+        <div class="section-inner fade-up">
+            <div class="section-header">
+                <span class="section-badge">Partnerships</span>
+                <h2 class="section-title">Our <span class="text-red">Sponsors</span></h2>
+                <p class="section-subtitle">
+                    Backed by organizations that believe in the power of East African enterprise storytelling.
+                    Strategic partnerships that drive mutual growth and regional impact.
+                </p>
+            </div>
+
+            <div class="sponsors-grid">
+                <div class="sponsor-card">
+                    <div class="sponsor-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h4 class="sponsor-name">Core Sponsor</h4>
+                    <p class="sponsor-tier">Title Partnership</p>
+                    <p class="sponsor-desc">Premium brand placement across all episodes, dedicated segments, and co-branded content series.</p>
+                    <span class="sponsor-status sponsor-status-active">Active</span>
+                </div>
+                <div class="sponsor-card">
+                    <div class="sponsor-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h4 class="sponsor-name">Episode Sponsor</h4>
+                    <p class="sponsor-tier">Per-Episode Integration</p>
+                    <p class="sponsor-desc">Mid-roll mentions, pre-roll integration, and branded segment backing on selected episodes.</p>
+                    <span class="sponsor-status">Available</span>
+                </div>
+                <div class="sponsor-card">
+                    <div class="sponsor-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h4 class="sponsor-name">Community Sponsor</h4>
+                    <p class="sponsor-tier">Audience Growth</p>
+                    <p class="sponsor-desc">Supports community initiatives, live event sponsorships, and audience engagement programs.</p>
+                    <span class="sponsor-status">Available</span>
+                </div>
+            </div>
+
+            <div class="sponsors-cta fade-up">
+                <p>Interested in becoming a sponsor?</p>
+                <a href="#invite-guest" class="btn btn-primary">Become a Sponsor</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== INVITE GUEST SECTION ===================== -->
+<section class="guest-section" id="invite-guest">
+    <div class="section-inner fade-up">
+        <div class="section-header">
+            <span class="section-badge">Guest Proposal</span>
+            <h2 class="section-title">Invite Proposal <span class="text-red">Form</span></h2>
+            <p class="section-subtitle">
+                Submit a guest proposal for the Alive Podcast Network.
+                Our editorial team reviews every submission within 48 hours.
+            </p>
+        </div>
+
+        <div class="proposal-layout">
+            <!-- Left: Guest visual -->
+            <div class="proposal-visual">
+                <div class="proposal-image-wrapper">
+                    <img src="assets/logo.png" alt="Alive Podcast" class="proposal-image">
+                    <div class="proposal-image-overlay"></div>
+                </div>
+                <div class="proposal-visual-info">
+                    <div class="proposal-visual-badge">Live on YouTube</div>
+                    <h3>270K+ Subscribers</h3>
+                    <p>Your guest will be featured across our primary channel and sub-channels, reaching a highly engaged Ethiopian and East African business audience.</p>
+                    <div class="proposal-visual-stats">
+                        <div class="pv-stat">
+                            <span class="pv-stat-num">400+</span>
+                            <span class="pv-stat-label">Episodes</span>
+                        </div>
+                        <div class="pv-stat">
+                            <span class="pv-stat-num">10M+</span>
+                            <span class="pv-stat-label">Views</span>
+                        </div>
+                        <div class="pv-stat">
+                            <span class="pv-stat-num">450K+</span>
+                            <span class="pv-stat-label">Monthly Reach</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: The form -->
+            <div class="proposal-form-wrapper">
+                <form class="proposal-form" id="proposalForm">
+                    <div class="form-header">
+                        <h3 class="form-title">Invite Proposal Form</h3>
+                        <span class="form-subtitle">All fields marked with * are required</span>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prop-guest-name">PROPOSED GUEST NAME *</label>
+                            <input type="text" id="prop-guest-name" placeholder="e.g. Daniel Bekele" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="prop-guest-title">GUEST TITLE *</label>
+                            <input type="text" id="prop-guest-title" placeholder="e.g. CEO, TechVista Ethiopia" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prop-category">CATEGORY *</label>
+                            <div class="select-wrapper">
+                                <select id="prop-category" required>
+                                    <option value="" disabled selected>Select category</option>
+                                    <option value="tech-ai">Tech & AI</option>
+                                    <option value="finance">Finance & Investment</option>
+                                    <option value="real-estate">Real Estate & Construction</option>
+                                    <option value="agriculture">Agriculture & Agribusiness</option>
+                                    <option value="manufacturing">Manufacturing & Industry</option>
+                                    <option value="health">Healthcare & Pharma</option>
+                                    <option value="education">Education & Training</option>
+                                    <option value="media">Media & Entertainment</option>
+                                    <option value="logistics">Logistics & Transport</option>
+                                    <option value="fintech">Fintech & Digital Banking</option>
+                                    <option value="ecommerce">E-Commerce & Retail</option>
+                                    <option value="energy">Energy & Utilities</option>
+                                    <option value="tourism">Tourism & Hospitality</option>
+                                    <option value="policy">Policy & Governance</option>
+                                    <option value="personal-dev">Personal Development</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <svg class="select-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="prop-email">GUEST EMAIL</label>
+                            <input type="email" id="prop-email" placeholder="guest@email.com">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prop-org">ORGANIZATION</label>
+                            <input type="text" id="prop-org" placeholder="Company or institution name">
+                        </div>
+                        <div class="form-group">
+                            <label for="prop-link">GUEST LINKEDIN / SOCIAL</label>
+                            <input type="url" id="prop-link" placeholder="https://linkedin.com/in/...">
+                        </div>
+                    </div>
+
+                    <div class="form-group form-group-full">
+                        <label for="prop-bio">SHORT BIO *</label>
+                        <textarea id="prop-bio" rows="4" placeholder="Brief professional background of the proposed guest. What makes them a compelling voice for our audience?" required></textarea>
+                        <span class="char-count"><span id="bioCount">0</span> / 500</span>
+                    </div>
+
+                    <div class="form-group form-group-full">
+                        <label for="prop-topics">PROPOSED TOPICS OF DISCUSSION</label>
+                        <textarea id="prop-topics" rows="3" placeholder="List 2-3 specific topics or questions you'd like to see covered in the episode..."></textarea>
+                    </div>
+
+                    <div class="form-group form-group-full">
+                        <label for="prop-note">ADDITIONAL NOTES</label>
+                        <input type="text" id="prop-note" placeholder="Any additional context or special requests...">
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Submit Proposal
+                        </button>
+                        <button type="reset" class="btn btn-reset" id="resetBtn">
+                            Clear Form
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="about-section" id="about">
+        <div class="section-inner fade-up">
+            <div class="section-header">
+                <span class="section-badge">Who We Are</span>
+                <h2 class="section-title">About <span class="text-red">Alive Podcast</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-main">
+                    <div class="about-card about-card-featured">
+                        <div class="about-card-glow"></div>
+                        <h3>Our Mission</h3>
+                        <p>
+                            Alive Podcast exists to amplify the voices shaping Ethiopia's economic future.
+                            Through in-depth, long-form conversations with entrepreneurs, policymakers,
+                            and thought leaders, we create a living archive of East African commercial
+                            intelligence — accessible to anyone, anywhere.
+                        </p>
+                        <p>
+                            We don't do surface-level interviews. Every episode is a deep dive into the
+                            strategies, failures, and breakthroughs that define the region's most ambitious
+                            builders. Our content is designed to be both immediately actionable and
+                            historically significant.
+                        </p>
+                    </div>
+                </div>
+                <div class="about-side">
+                    <div class="about-card">
+                        <h4>What We Cover</h4>
+                        <ul class="about-list">
+                            <li>Enterprise strategy & scaling</li>
+                            <li>Policy & regulatory landscapes</li>
+                            <li>Technology & innovation ecosystems</li>
+                            <li>Personal development & leadership</li>
+                            <li>Regional market analysis</li>
+                            <li>Founder stories & lessons</li>
+                        </ul>
+                    </div>
+                    <div class="about-card">
+                        <h4>By The Numbers</h4>
+                        <div class="about-stats-mini">
+                            <div class="about-stat-mini">
+                                <span class="about-stat-num">2020</span>
+                                <span class="about-stat-label">Year Founded</span>
+                            </div>
+                            <div class="about-stat-mini">
+                                <span class="about-stat-num">2</span>
+                                <span class="about-stat-label">Sub-Channels</span>
+                            </div>
+                            <div class="about-stat-mini">
+                                <span class="about-stat-num">Weekly</span>
+                                <span class="about-stat-label">Release Schedule</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-card">
+                        <h4>Host Profile</h4>
+                        <div class="host-mini">
+                            <div class="host-mini-avatar">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5"/>
+                                    <path d="M20 21a8 8 0 1 0-16 0" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Abhram Fantu</strong>
+                                <span>Founder & Lead Host</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <svg class="footer-logo-svg" viewBox="0 0 140 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="0" y="0" width="36" height="36" rx="8" fill="#2B0000"/>
+                        <rect x="0" y="0" width="36" height="36" rx="8" stroke="rgba(255,26,26,0.3)" stroke-width="1"/>
+                        <path d="M10 10L18 18L10 26" stroke="#FF1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M18 10L26 18L18 26" stroke="#FF1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+                        <text x="44" y="25" font-family="Poppins, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">ALIVE</text>
+                        <text x="110" y="25" font-family="Poppins, sans-serif" font-size="8" font-weight="500" fill="#FF1A1A" letter-spacing="1.5">FM</text>
+                    </svg>
+                    <p class="footer-tagline">Where Leaders Inspire Ethiopian Enterprise</p>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-col">
+                        <h4>Platform</h4>
+                        <a href="#episodes">Episodes</a>
+                        <a href="#sub-channels">Sub-Channels</a>
+                        <a href="#episodes">Guest Library</a>
+                        <a href="#sponsors">Sponsors</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#about">About</a>
+                        <a href="#invite-guest">Invite Guest</a>
+                        <a href="#about">Press Kit</a>
+                        <a href="mailto:contact@alivepodcast.com">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="https://www.youtube.com/@journyofabrsh" target="_blank" rel="noopener noreferrer">YouTube</a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://x.com" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Alive Media Network. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
