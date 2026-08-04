@@ -600,10 +600,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // ============================================================
   // YOUTUBE INTEGRATION — Live channel data
-  // Channel extracted from the official links in index.html:
-  // https://www.youtube.com/@journyofabrsh
+  // Official Alive Podcast channel:
+  // https://www.youtube.com/@alive_podcast_Abrham
   // ============================================================
-  var YT_CHANNEL_ID = "UCuMk3HLaGBCQXnmyLBZxrKQ"; // @journyofabrsh
+  var YT_CHANNEL_ID = "UCBGFX2wURc0TPxsZiuV0clg"; // @alive_podcast_Abrham
 
   // OPTIONAL: paste a YouTube Data API v3 key between the quotes below to
   // fetch uploads through the official API. Leave it empty ("") and the
