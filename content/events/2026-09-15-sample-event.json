@@ -1,0 +1,8 @@
+{
+  "title": "Sample Event — Alive Podcast Live Recording",
+  "date": "2026-09-15T18:00:00.000Z",
+  "location": "Addis Ababa, Ethiopia",
+  "image": "",
+  "description": "This is a sample event created during CMS setup. Edit or delete it from the admin panel (Events collection). New events created in the CMS are stored here in content/events/ and are ready to display once an Events section is added to the site.",
+  "link": ""
+}

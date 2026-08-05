@@ -1,0 +1,46 @@
+{
+  "tiers": [
+    {
+      "badge": "Starter",
+      "name": "Pre-Roll Ad",
+      "description": "15-second branded intro placed before episode content. Appears on all new uploads for 30 days.",
+      "features": ["15s video slot", "30-day rotation", "View count included"],
+      "featured": false
+    },
+    {
+      "badge": "Popular",
+      "name": "Mid-Roll Spotlight",
+      "description": "60-second dedicated segment mid-episode with host read and on-screen branding. Maximum viewer retention.",
+      "features": [
+        "60s dedicated segment",
+        "Host verbal endorsement",
+        "On-screen brand card",
+        "Performance report"
+      ],
+      "featured": true
+    },
+    {
+      "badge": "Premium",
+      "name": "Dedicated Episode",
+      "description": "Full episode produced around your brand, product, or executive. Complete creative control and ownership.",
+      "features": [
+        "Full episode length",
+        "Creative direction",
+        "Cross-posted to shorts",
+        "Telegram promotion"
+      ],
+      "featured": false
+    },
+    {
+      "badge": "Add-On",
+      "name": "Telegram Cross-Promo",
+      "description": "Blast to our Telegram community of 50K+ members. Instant reach with direct engagement metrics.",
+      "features": [
+        "50K+ Telegram reach",
+        "Direct link placement",
+        "Engagement analytics"
+      ],
+      "featured": false
+    }
+  ]
+}

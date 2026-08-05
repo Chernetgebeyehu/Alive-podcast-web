@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "headline_line1": "Where Leaders",
+    "headline_accent": "Inspire",
+    "headline_line3": "Ethiopian Enterprise",
+    "host_name": "Abhram Fantu",
+    "description": "A media node documenting the innovation and growth of East Africa's most ambitious commercial pioneers — through long-form conversations, strategic breakdowns, and unfiltered insight."
+  },
+  "stats": {
+    "label": "Trusted by Top-Tier Regional Operators",
+    "items": [
+      { "value": 270, "suffix": "K+", "desc": "YouTube Subscribers" },
+      { "value": 400, "suffix": "+", "desc": "Episodes Produced" },
+      { "value": 10, "suffix": "M+", "desc": "Aggregate Views" },
+      { "value": 450, "suffix": "K+", "desc": "Monthly Channel Reach" }
+    ]
+  },
+  "sponsor_banner": {
+    "tag": "For Brands",
+    "heading": "Reach 270K+ Engaged Ethiopian Business Minds",
+    "text": "Pre-roll, mid-roll, and dedicated episode placements available."
+  }
+}

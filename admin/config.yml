@@ -1,0 +1,164 @@
+# ============================================================
+# DECAP CMS CONFIGURATION — Alive Podcast (GitHub Pages)
+# ============================================================
+# Backend: GitHub. Because this site is hosted on GitHub Pages
+# (a static host), Decap CMS needs an external OAuth provider to
+# complete the GitHub login handshake — a static host cannot keep
+# the OAuth client secret. See admin/OAUTH_SETUP.md for the exact
+# manual steps. Until `base_url` below points at a real OAuth
+# provider, the /admin/ login button will not work. Nothing else
+# on the site is affected.
+# ============================================================
+
+backend:
+  name: github
+  repo: Chernetgebeyehu/Alive-podcast-web
+  branch: main
+  # REQUIRED MANUAL STEP — replace with the URL of your deployed
+  # OAuth provider (see admin/OAUTH_SETUP.md). Do NOT put your
+  # GitHub Client ID or Secret in this file.
+  base_url: https://REPLACE-WITH-YOUR-OAUTH-PROVIDER.workers.dev
+
+# Where uploaded images are stored in the repo, and the path the
+# site uses to reference them (relative so it works both on
+# https://chernetgebeyehu.github.io/Alive-podcast-web/ and on a
+# custom domain).
+media_folder: "public/uploads"
+public_folder: "public/uploads"
+
+site_url: https://chernetgebeyehu.github.io/Alive-podcast-web
+display_url: https://chernetgebeyehu.github.io/Alive-podcast-web
+logo_url: https://chernetgebeyehu.github.io/Alive-podcast-web/assets/logo.png
+
+# Simple publish mode: saving in the CMS commits straight to main,
+# which triggers a GitHub Pages rebuild automatically.
+publish_mode: simple
+
+collections:
+  # ----------------------------------------------------------
+  # PAGES — singleton files for page-level text
+  # ----------------------------------------------------------
+  - name: "pages"
+    label: "Pages"
+    files:
+      - name: "home"
+        label: "Home Page"
+        file: "content/pages/home.json"
+        fields:
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Headline — Line 1", name: "headline_line1", widget: "string" }
+              - { label: "Headline — Accent Word", name: "headline_accent", widget: "string", hint: "Rendered in the orange accent style" }
+              - { label: "Headline — Line 3", name: "headline_line3", widget: "string" }
+              - { label: "Host Name", name: "host_name", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - label: "Statistics"
+            name: "stats"
+            widget: "object"
+            fields:
+              - { label: "Label Above Stats", name: "label", widget: "string" }
+              - label: "Stat Cards"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Number", name: "value", widget: "number", value_type: "int" }
+                  - { label: "Suffix", name: "suffix", widget: "string", hint: "e.g. K+, M+, +" }
+                  - { label: "Description", name: "desc", widget: "string" }
+          - label: "Sponsor Banner"
+            name: "sponsor_banner"
+            widget: "object"
+            fields:
+              - { label: "Tag", name: "tag", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Text", name: "text", widget: "string" }
+
+      - name: "about"
+        label: "About Section"
+        file: "content/pages/about.json"
+        fields:
+          - { label: "Mission Paragraphs", name: "mission", widget: "list", field: { label: "Paragraph", name: "paragraph", widget: "text" } }
+          - { label: "What We Cover", name: "cover_items", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+          - label: "By The Numbers"
+            name: "numbers"
+            widget: "list"
+            fields:
+              - { label: "Value", name: "value", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+          - label: "Host Profile"
+            name: "host"
+            widget: "object"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Role", name: "role", widget: "string" }
+
+      - name: "sponsors_page"
+        label: "Sponsors Section"
+        file: "content/pages/sponsors.json"
+        fields:
+          - label: "Ad Placement Tiers"
+            name: "tiers"
+            widget: "list"
+            fields:
+              - { label: "Badge", name: "badge", widget: "string", hint: "e.g. Starter, Popular, Premium, Add-On" }
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Features", name: "features", widget: "list", field: { label: "Feature", name: "feature", widget: "string" } }
+              - { label: "Featured (highlighted card)", name: "featured", widget: "boolean", default: false, required: false }
+
+  # ----------------------------------------------------------
+  # SETTINGS — contact info & social links
+  # ----------------------------------------------------------
+  - name: "settings"
+    label: "Settings"
+    files:
+      - name: "contact"
+        label: "Contact & Social Links"
+        file: "content/settings/contact.json"
+        fields:
+          - { label: "Contact Email", name: "email", widget: "string" }
+          - { label: "YouTube URL", name: "youtube", widget: "string" }
+          - { label: "Instagram URL", name: "instagram", widget: "string" }
+          - { label: "LinkedIn URL", name: "linkedin", widget: "string" }
+          - { label: "X / Twitter URL", name: "twitter", widget: "string" }
+
+  # ----------------------------------------------------------
+  # EVENTS — folder collection (one file per event)
+  # NOTE: the current site design has no Events section on the
+  # page yet; entries created here are stored in the repo and
+  # ready to render whenever an Events section is added.
+  # ----------------------------------------------------------
+  - name: "events"
+    label: "Events"
+    folder: "content/events"
+    create: true
+    extension: "json"
+    format: "json"
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}} — {{date}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Date", name: "date", widget: "datetime" }
+      - { label: "Location", name: "location", widget: "string", required: false }
+      - { label: "Image", name: "image", widget: "image", required: false }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Link (tickets / details)", name: "link", widget: "string", required: false }
+
+  # ----------------------------------------------------------
+  # GALLERY — folder collection (one file per photo)
+  # Same note as Events: content is CMS-managed and repo-stored,
+  # ready for a future Gallery section.
+  # ----------------------------------------------------------
+  - name: "gallery"
+    label: "Gallery"
+    folder: "content/gallery"
+    create: true
+    extension: "json"
+    format: "json"
+    summary: "{{title}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Image", name: "image", widget: "image" }
+      - { label: "Caption", name: "caption", widget: "string", required: false }
+      - { label: "Date", name: "date", widget: "datetime", required: false }

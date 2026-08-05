@@ -1,0 +1,23 @@
+{
+  "mission": [
+    "Alive Podcast exists to amplify the voices shaping Ethiopia's economic future. Through in-depth, long-form conversations with entrepreneurs, policymakers, and thought leaders, we create a living archive of East African commercial intelligence — accessible to anyone, anywhere.",
+    "We don't do surface-level interviews. Every episode is a deep dive into the strategies, failures, and breakthroughs that define the region's most ambitious builders. Our content is designed to be both immediately actionable and historically significant."
+  ],
+  "cover_items": [
+    "Enterprise strategy & scaling",
+    "Policy & regulatory landscapes",
+    "Technology & innovation ecosystems",
+    "Personal development & leadership",
+    "Regional market analysis",
+    "Founder stories & lessons"
+  ],
+  "numbers": [
+    { "value": "2020", "label": "Year Founded" },
+    { "value": "2", "label": "Sub-Channels" },
+    { "value": "Weekly", "label": "Release Schedule" }
+  ],
+  "host": {
+    "name": "Abhram Fantu",
+    "role": "Founder & Lead Host"
+  }
+}
